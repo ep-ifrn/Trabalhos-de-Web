@@ -1,0 +1,13 @@
+<h2>Lista de Produtos</h2>
+
+<ul>
+  @for (produto of produtos(); track produto.id) {
+    <li>
+      <a [routerLink]="['/produtos', produto.id]">
+        {{ produto.nome }} ({{ produto.marca }}) - R$ {{ produto.preco }}
+      </a>
+    </li>
+  } @empty {
+    <p>A carregar produtos...</p>
+  }
+</ul>

@@ -1,0 +1,17 @@
+<h2>Detalhes do Produto</h2>
+
+@if (produto(); as item) {
+  <div>
+    <img [src]="item.foto" [alt]="item.nome" width="200">
+    <p><strong>Nome:</strong> {{ item.nome }}</p>
+    <p><strong>Marca:</strong> {{ item.marca }}</p>
+    <p><strong>Preço:</strong> R$ {{ item.preco }}</p>
+    <p><strong>Quantidade em stock:</strong> {{ item.quantidade }}</p>
+    <p><strong>Descrição:</strong> {{ item.descricao }}</p>
+  </div>
+} @else {
+  <p>A carregar detalhes do produto...</p>
+}
+
+<br>
+<a routerLink="/produtos">Voltar para a lista</a>
